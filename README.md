@@ -163,7 +163,8 @@ No local installation is required. The notebook installs Java 17 and the Python 
 
 Monthly revenue:
 
-<img width="826" height="393" alt="image" src="https://github.com/user-attachments/assets/5a439af9-132f-41ff-897e-d8ee8ec78a43" 
+<img width="826" height="393" alt="image" src="https://github.com/user-attachments/assets/404a9dd6-7222-48ea-bc48-3e54a4c1b038" />
+
 
 Top 10 countries by revenue:
 
