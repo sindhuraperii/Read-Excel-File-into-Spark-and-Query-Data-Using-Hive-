@@ -122,11 +122,10 @@ Read-Excel-into-Spark-and-Query-with-Hive/
 ├── Read_Excel_into_Spark_and_Query_with_Hive.ipynb  # Full notebook with comments
 ├── .gitignore                                       # Keeps large data files out of the repo
 └── images/                                          # Output screenshots and charts
-    ├── 01_schema_and_row_count.png
     ├── 02_monthly_revenue.png
     ├── 03_top_countries.png
     ├── 04_top_products.png
-    └── 05_partition_timing.png
+   
 ```
 
 ## ⚙️ Setup
